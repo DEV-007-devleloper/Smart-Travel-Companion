@@ -1,0 +1,10 @@
+{
+  "name": "Remix Smart Tourist Companion - UI Stable Version 2",
+  "description": "An AI-powered tourist guidance platform featuring ML-based crowd prediction, crowd safety index, best visit time recommendations, nearby attraction guides, trip planner, and an intelligent AI Travel Assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
